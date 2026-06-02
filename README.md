@@ -1,30 +1,59 @@
-### Hi there 👋 It's Alvee here!
+# Hi, I'm Alvee 👋
 
-I am a programmer and had been a researcher at the IBM/UNB Centre for Advanced Studies - Atlantic [CAS-Atlantic](https://github.com/CAS-Atlantic) during my master's in computer science at the University of New Brunswick. My research topic was SIMD support to Eclipse OpenJ9 for the AArch64 platform ([CAS Project ID - 1035](https://www-01.ibm.com/ibm/cas/canada/projects?projectId=1035)). Notable open-source projects that I contributed to include [Eclipse OMR](https://github.com/eclipse/omr) and [Eclipse OpenJ9](https://github.com/eclipse-openj9/openj9).
+**Software Engineer** focused on distributed systems, enterprise search, and production AI — currently at **M-Files Canada** in Fredericton.
 
-#### Interests : C++, Java, Microservices, Software Engineering
+I build LLM-powered retrieval systems, agentic search pipelines, and scalable indexing infrastructure on Azure. Before that, I was a researcher at **IBM/UNB CAS-Atlantic**, implementing SIMD support for Eclipse OpenJ9 on AArch64 — contributing to the **IBM Project of the Year (2020)** and publishing at ACM Computing Frontiers 2022.
 
-[![Alvee's github stats](https://github-readme-stats.vercel.app/api?username=alvee-unb&count_private=true&hide=stars&show_icons=true&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats)
+---
 
-Email To: <a href='mailto:alvee.n@unb.ca'>alvee.n@unb.ca</a>
+## 🔭 Currently Working On
 
-[![Connect on LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-alvee-noor)
+- Agentic conversational search and context-aware enterprise information retrieval
+- RAG pipelines, vector search, and Azure AI Foundry integrations
+- LLM safety evaluation — [AgentEvalHub](https://github.com/alvee-unb/AgentEvalHub)
 
-<a href="#"><img src="https://badges.pufler.dev/visits/alvee-unb"></a>
+---
 
+## 🛠️ Tech Stack
 
+| Area                       | Tools                                                                                                                                              |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Languages**              | Python, C#, C++, JavaScript, SQL                                                                                                                   |
+| **Frameworks & Libraries** | .NET, LangGraph, Qt, Boost, OpenCV                                                                                                                 |
+| **AI & Evaluation**        | LLMs, Agentic AI, RAG, Vector Search, AI Evaluation, AI Safety Testing, Inspect AI, MLflow, HuggingFace Datasets, Prompt Engineering, Algolia, MCP |
+| **Cloud & Infrastructure** | Azure AI Foundry, Azure OpenAI, Azure Functions, Cosmos DB, Key Vault, Docker, GitHub Actions, CI/CD                                               |
+| **Architecture & Systems** | Distributed Systems, Microservices, Multithreading, Parallel Processing, Design Patterns, Reproducible Workflows                                   |
+| **Tools & Databases**      | Git, GitHub, GitLab, Visual Studio, Bruno, MSSQL, PostgreSQL                                                                                       |
 
-<!--
-**alvee-unb/alvee-unb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [AgentEvalHub](https://github.com/alvee-unb/AgentEvalHub)
+
+`Python` `LangGraph` `Inspect AI` `MLflow` `HuggingFace` `Ollama`
+
+End-to-end evaluation platform for benchmarking agentic LLM systems. Includes a custom AI safety benchmark dataset covering prompt injection, jailbreak attacks, hallucination detection, tool abuse, and data leakage — with MLflow experiment tracking and automated HTML/JSON reporting.
+
+### [Photo-Annotator](https://github.com/Alvee93/PhotoAnnotator)
+
+`C++` `Qt` `OpenCV` `Geospatial APIs`
+
+Automated photo classification and contextual metadata analysis using OpenCV-based facial recognition, integrated with Google Geocoding, Google Calendar, Sunrise-Sunset, and Weatherbit APIs.
+
+---
+
+## 📄 Publications
+
+- **SIMD Support to Improve Eclipse OpenJ9 Performance on the AArch64 Platform**  
+  _ACM Computing Frontiers 2022_ · [doi.org/10.1145/3528416.3530233](https://doi.org/10.1145/3528416.3530233)
+
+- **Photo Annotation: A Study on Automatic Photo Management Based on Contextual Information**  
+  _ICAEE 2019_ · [doi.org/10.1109/ICAEE48663.2019.8975677](https://doi.org/10.1109/ICAEE48663.2019.8975677)
+
+---
+
+## 📫 Get in Touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-alvee-noor/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvee.e1tech@gmail.com)
