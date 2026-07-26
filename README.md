@@ -1,6 +1,6 @@
 # Hi, I'm Alvee 👋
 
-**Software Engineer** focused on distributed systems, enterprise search, and production AI — currently at **M-Files Canada** in Fredericton.
+**Software Engineer** focused on distributed systems, enterprise search, and production AI; all from the beautiful province of New Brunswick, 🇨🇦.
 
 I build LLM-powered retrieval systems, agentic search pipelines, and scalable indexing infrastructure on Azure. Before that, I was a researcher at **IBM/UNB CAS-Atlantic**, implementing SIMD support for Eclipse OpenJ9 on AArch64 — contributing to the **IBM Project of the Year (2020)** and publishing at ACM Computing Frontiers 2022.
 
@@ -8,8 +8,9 @@ I build LLM-powered retrieval systems, agentic search pipelines, and scalable in
 
 ## 🔭 Currently Working On
 
-- Agentic conversational search and context-aware enterprise information retrieval
+- Context-aware enterprise information retrieval and Agentic Conversational Search.
 - RAG pipelines, vector search, and Azure AI Foundry integrations
+- Full-stack data visualization and planning tool — [SproutPlot](https://github.com/alvee-unb/SproutPlot)
 - LLM safety evaluation — [AgentEvalHub](https://github.com/alvee-unb/AgentEvalHub)
 
 ---
@@ -18,7 +19,7 @@ I build LLM-powered retrieval systems, agentic search pipelines, and scalable in
 
 | Area                       | Tools                                                                                                                                              |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Languages**              | Python, C#, C++, JavaScript, SQL                                                                                                                   |
+| **Languages**              | C#, Python, C++, JavaScript, SQL                                                                                                                   |
 | **Frameworks & Libraries** | .NET, LangGraph, Qt, Boost, OpenCV                                                                                                                 |
 | **AI & Evaluation**        | LLMs, Agentic AI, RAG, Vector Search, AI Evaluation, AI Safety Testing, Inspect AI, MLflow, HuggingFace Datasets, Prompt Engineering, Algolia, MCP |
 | **Cloud & Infrastructure** | Azure AI Foundry, Azure OpenAI, Azure Functions, Cosmos DB, Key Vault, Docker, GitHub Actions, CI/CD                                               |
@@ -28,6 +29,12 @@ I build LLM-powered retrieval systems, agentic search pipelines, and scalable in
 ---
 
 ## 🚀 Projects
+
+### [AgentEvalHub](https://github.com/alvee-unb/SproutPlot)
+
+`ASP.NET Core` `PostgreSQL` `React` `TypeScript` `Vite` `Tailwind CSS`
+
+A full-stack data visualization and planning tool with a PostgreSQL backend and React/TypeScript frontend, integrating reverse-geocoding-based weather with real-time UI updates.
 
 ### [AgentEvalHub](https://github.com/alvee-unb/AgentEvalHub)
 
