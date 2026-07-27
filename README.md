@@ -30,7 +30,7 @@ I build LLM-powered retrieval systems, agentic search pipelines, and scalable in
 
 ## 🚀 Projects
 
-### [AgentEvalHub](https://github.com/alvee-unb/SproutPlot)
+### [SproutPlot](https://github.com/alvee-unb/SproutPlot)
 
 `ASP.NET Core` `PostgreSQL` `React` `TypeScript` `Vite` `Tailwind CSS`
 
